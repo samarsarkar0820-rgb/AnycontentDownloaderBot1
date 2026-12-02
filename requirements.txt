@@ -1,5 +1,5 @@
 pyTelegramBotAPI
 yt-dlp
-gallery-dl
 Flask
 requests
+gallery-dl
