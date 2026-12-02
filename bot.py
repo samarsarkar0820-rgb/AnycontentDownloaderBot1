@@ -398,10 +398,9 @@ def help_text(message):
 
 # -------------------- START --------------------
 if __name__ == "__main__":
-    Thread(target=keep_alive, daemon=True).start()
+    threading.Thread(target=keep_alive, daemon=True).start()
     bot.infinity_polling(
         skip_pending=True,
         timeout=30,
         long_polling_timeout=30
-                    )
-    
+    )
